@@ -6,10 +6,10 @@
 - [Elves](Elves)
 - [Dwarves](Dwarves)
 - [Halflings](Halflings)
-- [Gnome](Gnome)
+- [Gnomes](Gnomes)
 - [Dragonborn](Dragonborn)
-- [Orc](Orc)
-- [Tiefling](Tiefling)
+- [Orcs](Orcs)
+- [Tieflings](Tieflings)
 
 ## New
 
