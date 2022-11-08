@@ -1,4 +1,4 @@
-# Humans of Entaras
+# Humans
 
 Humans are a cosmopolitan species in Entaras, playing a major role during most of its history — for better or for worse. Famous humans like [Allassiel Irgimramye](AllassielIrgimramye) have literally reshaped the orbit of the moons, affecting the life of millions and changing the world irreversibly. Other nameless heroes work tirelessly to ensure that the delicate peace prevails between the different states and cultures of Entaras.
 
