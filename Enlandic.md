@@ -1,0 +1,3 @@
+# The people at land's end
+
+The Enlandic ("people at the land's end", in their original language) are a group of humans that live on the northern edge of the western continent of Aliors. SInce the beginning of time the Enlandic have been people of the sea, hard working, trying to remain away from the big conflicts that impacted Entaras. Their pragmatism resulted in many important alliances with other cultures around them. 
