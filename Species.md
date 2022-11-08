@@ -1,6 +1,6 @@
 # Races of Entaras
 
-- [Human](Human)
+- [Human](Species/Human)
 - Elf
 - Dwarf
 - Halfling
