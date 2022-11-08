@@ -1,5 +1,9 @@
 # States of Entaras
 
+![Screenshot 2022-11-06 at 19-52-20 Azgaar's Fantasy Map Generator](https://user-images.githubusercontent.com/1534870/200466491-0ce4857c-0d38-4009-8457-8a2d0df42d9e.png)
+
+![Entaras States by Total population grouped by Culture 2022-11-06-19-44](https://user-images.githubusercontent.com/1534870/200466523-44788236-0f4b-42e6-994a-f9d20f5ce334.svg)
+
  - [Avenian Empire](Avenia)
  - [Confederacy of Calcesteria](Calcesteria)
  - [Neutrals](Neutrals)
