@@ -4,10 +4,10 @@
 - [Elves](Elves)
 - [Dwarves](Dwarves)
 - [Halflings](Halflings)
-- [Gnome](Gnome)
-- [Dragonborn](Dragonborn)
-- [Orc](Orc)
-- [Tiefling](Tiefling)
+- [Gnomes](Gnomes)
+- [Dragonborns](Dragonborns)
+- [Orcs](Orcs)
+- [Tieflings](Tieflings)
 - [Asinino](Asinino)
 
 # Cultures
