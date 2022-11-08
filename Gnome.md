@@ -1,0 +1,5 @@
+# Gnomes
+
+Legend says that gnomes are the children of elves who refused to grow up. The gnomes of Entaras developed their culture in the island of [Loriandel](Loriandel) together with the [elves](Elves), sharing with them the [Floresti](Floresti) and [Arcanesti](Arcanesti) cultures. After the [Second War](SecondWar) most of the gnomes relocated to the island of [Gnomegarden](Gnomegarden), only to see their newfound capital destroyed after a few centuries during the [Last War](LastWar).
+
+The remaining gnomes were scattered across Entaras. Some went back to [Loriandel](Loriandel), some joined the [Newleighian Trade Company](Newleighia), some moved to the [Free Territory of Hinkia](Newleighia). Many others moved to [New New Port](NewNewPort), trying to start a new community in one of its shattered neighborhoods.
